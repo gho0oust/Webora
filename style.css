@@ -51,3 +51,18 @@
 @keyframes float{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(-5deg) translateY(-9px)}}
 @media(max-width:680px){.form-grid{grid-template-columns:1fr;gap:0}.hero h1{font-size:clamp(39px,10.5vw,65px)}.browser-frame{margin:10px 10px 0}.inquiry button{width:100%}}
 @media(prefers-reduced-motion:reduce){.hero-copy,.art .mock{animation:none}}
+
+.device-art{height:460px;overflow:hidden;position:relative;background:radial-gradient(ellipse at 48% 48%,#62412d 0%,#302016 48%,#18120f 78%);display:block}
+.device-glow{position:absolute;inset:12%;border:1px solid #c18b5d33;border-radius:50%;transform:rotate(-25deg);box-shadow:0 0 0 24px #a36a4010,0 0 0 48px #a36a400b}
+.laptop{position:absolute;left:5%;top:20%;width:81%;transform:perspective(1100px) rotateY(8deg) rotateZ(-5deg);filter:drop-shadow(0 22px 18px #100905aa);animation:device-in .8s ease both}
+.laptop-screen{aspect-ratio:1.55;border:9px solid #30251f;border-top-width:11px;border-radius:15px 15px 5px 5px;background:linear-gradient(90deg,#f3e0c3 0%,#f3e0c3e8 40%,#f3e0c300 80%),url('images/cafe.jpg') center/cover;overflow:hidden;color:#59351f;box-shadow:inset 0 0 0 1px #b58c68}
+.screen-nav{display:flex;justify-content:space-between;align-items:center;padding:5% 6%;font:italic 700 clamp(10px,1.3vw,19px) Georgia,serif}.screen-nav span{font:600 clamp(5px,.6vw,9px) Arial}
+.screen-copy{padding:8% 7%}.screen-copy small,.phone-screen small{font:700 clamp(5px,.6vw,9px) Arial;letter-spacing:1px}.screen-copy strong,.phone-screen strong{display:block;font:italic 700 clamp(20px,3.8vw,60px)/.93 Georgia,serif;letter-spacing:-.06em;margin:4% 0 7%}.screen-copy span,.phone-screen span{display:inline-block;background:#724226;color:#fff4e2;padding:5px 9px;border-radius:20px;font:700 clamp(5px,.65vw,10px) Arial}
+.laptop-base{height:13px;width:112%;margin-left:-6%;background:linear-gradient(#aa8b72,#69513e 55%,#33251b);clip-path:polygon(5% 0,95% 0,100% 65%,96% 100%,4% 100%,0 65%);border-radius:0 0 12px 12px}
+.phone{position:absolute;right:5%;bottom:12%;width:23%;border:5px solid #3c2b21;border-radius:19px;background:#3c2b21;box-shadow:0 15px 25px #100905aa;transform:rotate(8deg);animation:phone-in .9s ease both;overflow:hidden}
+.phone-screen{aspect-ratio: .51;border-radius:13px;overflow:hidden;background:linear-gradient(180deg,#f3e0c3 0 45%,#f3e0c355 78%),url('images/cafe.jpg') center/cover;color:#59351f;padding:17% 9% 9%}.phone-notch{height:4px;width:40%;margin:0 auto 13%;background:#3c2b21;border-radius:8px}.phone-screen strong{font-size:clamp(11px,1.65vw,26px)}.phone-screen small,.phone-screen span{font-size:clamp(4px,.5vw,8px)}
+.device-label{position:absolute;left:7%;bottom:10%;border:1px solid #78553a;background:#35251c;color:#e5bf9b;border-radius:20px;padding:7px 12px;font-size:11px}
+@keyframes device-in{from{opacity:0;transform:translateY(12px) rotate(-5deg)}to{opacity:1;transform:perspective(1100px) rotateY(8deg) rotateZ(-5deg)}}
+@keyframes phone-in{from{opacity:0;transform:translateY(12px) rotate(8deg)}to{opacity:1;transform:rotate(8deg)}}
+@media(max-width:850px){.device-art{height:330px}}@media(max-width:680px){.device-art{height:310px}.screen-copy strong{font-size:clamp(24px,7vw,46px)}.phone-screen strong{font-size:clamp(12px,3vw,22px)}}
+@media(prefers-reduced-motion:reduce){.laptop,.phone{animation:none}}
