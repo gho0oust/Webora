@@ -38,3 +38,12 @@ if ('ResizeObserver' in window) {
 } else {
   window.addEventListener('resize', sizePreviews);
 }
+
+const inquiry = document.querySelector('#inquiry');
+if (inquiry) inquiry.addEventListener('submit', event => {
+  event.preventDefault();
+  const data = new FormData(inquiry);
+  const subject = 'Projektanfrage: ' + data.get('type');
+  const body = 'Name: ' + data.get('name') + '\nWebsite-Typ: ' + data.get('type') + '\n\n' + data.get('message');
+  window.location.href = 'mailto:' + window.WEBORA.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+});
