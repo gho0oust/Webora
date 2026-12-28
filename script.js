@@ -1,0 +1,25 @@
+const settings = window.WEBORA || {};
+const email = document.querySelector('#email-link');
+const whatsapp = document.querySelector('#whatsapp-link');
+if (settings.email) {
+  email.href = 'mailto:' + settings.email + '?subject=' + encodeURIComponent('Projektanfrage an Webora');
+  email.hidden = false;
+}
+if (settings.whatsapp) {
+  whatsapp.href = 'https://wa.me/' + settings.whatsapp.replace(/\D/g, '');
+  whatsapp.hidden = false;
+  whatsapp.target = '_blank';
+  whatsapp.rel = 'noopener noreferrer';
+}
+if (settings.email || settings.whatsapp) document.querySelector('#contact-note').hidden = true;
+document.querySelector('#year').textContent = new Date().getFullYear();
+const menu = document.querySelector('.menu');
+const nav = document.querySelector('#navigation');
+menu.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  menu.setAttribute('aria-expanded', String(open));
+});
+nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+  nav.classList.remove('open');
+  menu.setAttribute('aria-expanded', 'false');
+}));
