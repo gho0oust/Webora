@@ -47,3 +47,17 @@ if (inquiry) inquiry.addEventListener('submit', event => {
   const body = 'Name: ' + data.get('name') + '\nWebsite-Typ: ' + data.get('type') + '\n\n' + data.get('message');
   window.location.href = 'mailto:' + window.WEBORA.email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 });
+
+const range = document.querySelector('#compare-range');
+if (range) range.addEventListener('input', () => {
+  range.closest('.compare').style.setProperty('--split', range.value + '%');
+});
+document.querySelectorAll('.choose-package').forEach(button => {
+  button.addEventListener('click', () => {
+    const type = document.querySelector('#inquiry select[name="type"]');
+    if (!type) return;
+    type.value = button.dataset.package;
+    document.querySelector('#kontakt').scrollIntoView({behavior: 'smooth'});
+    type.focus({preventScroll: true});
+  });
+});
