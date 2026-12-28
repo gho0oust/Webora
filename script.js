@@ -23,3 +23,18 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
   nav.classList.remove('open');
   menu.setAttribute('aria-expanded', 'false');
 }));
+
+const previews = document.querySelectorAll('.site-preview');
+function sizePreviews() {
+  previews.forEach(box => {
+    const frame = box.querySelector('iframe');
+    frame.style.transform = 'scale(' + box.clientWidth / 1000 + ')';
+  });
+}
+sizePreviews();
+if ('ResizeObserver' in window) {
+  const observer = new ResizeObserver(sizePreviews);
+  previews.forEach(box => observer.observe(box));
+} else {
+  window.addEventListener('resize', sizePreviews);
+}

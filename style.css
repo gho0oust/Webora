@@ -38,3 +38,8 @@
 .craft{background:#d9d8d0;color:#363a35}.craft-layout{padding:18px 20px;background:#d9d8d0}
 .craft-layout strong{font:500 30px/1.1 Georgia,serif;letter-spacing:-1.5px;margin:40px 0 3px}
 .wood-panel{position:absolute;top:0;right:0;width:33%;height:100%;background:repeating-linear-gradient(88deg,#936542 0 2px,#b18054 3px 8px,#a17249 9px 13px);clip-path:polygon(35% 0,100% 0,100% 100%,0 100%)}
+
+.site-preview{width:100%;aspect-ratio:1000/620;position:relative;overflow:hidden;background:#2c211a}
+.site-preview iframe{width:1000px;height:620px;border:0;transform-origin:top left;pointer-events:none;position:absolute;top:0;left:0}
+.project-link{display:inline-block;margin-top:12px;color:var(--bright);font-size:14px;font-weight:700}
+.project-link:hover{text-decoration:underline}
