@@ -6,3 +6,35 @@
 @media(max-width:850px){.hero{grid-template-columns:1fr 1fr;min-height:auto}.art{height:340px}nav{gap:14px}.steps{grid-template-columns:repeat(2,1fr)}.card{padding:19px}.wrap{width:calc(100% - 40px)}}
 @media(max-width:680px){.nav{height:64px}.menu{display:block}nav{display:none;position:absolute;top:64px;left:0;right:0;background:#191624;padding:15px 20px;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch}nav.open{display:flex}nav a{padding:8px 0}.navcta{padding:8px 12px}.hero{grid-template-columns:1fr;padding-top:42px;padding-bottom:38px;gap:24px}h1{font-size:clamp(49px,12vw,76px)}.hero-copy>p{font-size:17px}.art{height:310px}.mockbody{height:190px}.mocktitle{font-size:40px}.three{grid-template-columns:1fr}.section{padding:42px 0}.steps{grid-template-columns:1fr 1fr;gap:14px}.steps h3{font-size:18px}.steps p{font-size:14px}.footer{flex-wrap:wrap}.preview{height:180px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+/* Webora — warmes Braun und individuelle Projektentwürfe */
+:root{--bg:#18120f;--panel:#241b16;--text:#f7ede3;--muted:#bcab9c;--line:#403027;--accent:#bc906b;--bright:#e4bf99}
+.header{background:rgba(24,18,15,.95)}
+.mark,.primary{background:linear-gradient(115deg,#e1b58d,#ad7652);color:#27160e;box-shadow:0 6px 24px #a46b3833}
+.gradient{background-image:linear-gradient(110deg,#f0d2b2,#c48d63 65%,#a86d48)}
+.eyebrow,.secondary,.icon,.navcta{background:#2b201a;border-color:#594131}
+.pulse{background:#d8aa80;box-shadow:0 0 12px #c99060}
+.art{background:radial-gradient(ellipse at 50% 52%,#795039,#442c20 42%,#241811 75%,#18120f)}
+.halo{background:radial-gradient(circle,#d29b6866,transparent 65%)}
+.orbit{border-color:#d6a17755}
+.mock{background:#332219;border-color:#b9876288;box-shadow:0 28px 65px #10090599,0 0 35px #ae764044}
+.mockbar,.floatcard{background:#39271c;border-color:#78533b}
+.mockbody{background:linear-gradient(130deg,#372217,#68432c)}
+.mocklabel,.mockbar span,.floatcard small,.floatcard span{color:#e2bb96}
+.mockshape{background:repeating-radial-gradient(ellipse at 32% 30%,#f0d0a6 0px,#d39e65 3px,#a97140 6px,#724426 10px,#492917 14px)}
+.mockpill{background:#d8aa80}.featured,.contact{background:linear-gradient(145deg,#39271b,#251a14);border-color:#755037}
+.tag{background:#583c28;color:#f0d1ad}.fine,.hero-note{color:#b4a08e}
+.preview{display:block;height:205px;padding:0}
+.cafe{background:#e8c99e;color:#54321e}.cafe-layout,.barber-layout,.craft-layout{height:100%;position:relative;overflow:hidden;padding:18px 20px}
+.cafe-layout{background:linear-gradient(115deg,#f4dfbb 0 53%,#bc7946 53% 100%);font-family:Georgia,serif}
+.cafe-layout small,.barber-layout small,.craft-layout small{display:block;font:700 8px/1.3 Segoe UI,Arial,sans-serif;letter-spacing:1.5px}
+.cafe-layout strong,.barber-layout strong,.craft-layout strong{display:block;position:relative;z-index:1}
+.cafe-layout strong{font:italic 700 34px/.94 Georgia,serif;letter-spacing:-2px;margin:17px 0 8px}
+.cafe-layout span,.barber-layout span,.craft-layout span{font-size:10px;position:relative;z-index:1}
+.coffee-cup{position:absolute;right:9%;top:26%;width:31%;aspect-ratio:1;border:8px solid #f5e1c4;background:radial-gradient(ellipse,#f4c588 0 15%,#9b542a 17% 40%,#5a301d 45% 65%,#d7aa79 68%);border-radius:50%;box-shadow:5px 10px 14px #653c2677}
+.barber{background:#171719;color:#f0e9de}.barber-layout{background:repeating-linear-gradient(130deg,transparent 0 18px,#ffffff08 19px 21px,transparent 22px 35px),linear-gradient(90deg,#18181b 0 70%,#712d29 70%);border-bottom:5px solid #aa4235}
+.barber-layout strong{font:900 34px/.92 Impact,Arial Narrow,Arial,sans-serif;letter-spacing:-1px;margin:18px 0 12px}
+.barber-layout span{color:#e9a596;text-transform:uppercase;letter-spacing:1px}
+.craft{background:#d9d8d0;color:#363a35}.craft-layout{padding:18px 20px;background:#d9d8d0}
+.craft-layout strong{font:500 30px/1.1 Georgia,serif;letter-spacing:-1.5px;margin:40px 0 3px}
+.wood-panel{position:absolute;top:0;right:0;width:33%;height:100%;background:repeating-linear-gradient(88deg,#936542 0 2px,#b18054 3px 8px,#a17249 9px 13px);clip-path:polygon(35% 0,100% 0,100% 100%,0 100%)}
